@@ -3,7 +3,8 @@
    No shared rule is removed; this file only adds/overrides for [lang="en"]. */
 
 html[lang="en"] body{direction:ltr;text-align:left}
-html[lang="en"] .skip{left:auto;right:12px}
+html[lang="en"] .skip{left:auto;right:12px;top:-120px}
+html[lang="en"] .skip:focus{top:68px}
 html[lang="en"] .nav a,
 html[lang="en"] .brand,
 html[lang="en"] .section-head,

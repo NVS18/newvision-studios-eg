@@ -64,7 +64,7 @@ p { margin: 0; }
   position: absolute; inset-inline-start: -9999px; top: 0; z-index: 100;
   background: #000; color: #fff; padding: 10px 16px; border-radius: 0 0 var(--radius) 0;
 }
-.skip:focus { inset-inline-start: 0; }
+.skip:focus { inset-inline-start: 0; top: 68px; }
 
 /* ---------------- header ---------------- */
 .site-header {
