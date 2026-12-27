@@ -1,0 +1,40 @@
+/* Newvision Studios — English (LTR) layer.
+   Loaded after styles.css. Adds LTR direction and Latin-first typography.
+   No shared rule is removed; this file only adds/overrides for [lang="en"]. */
+
+html[lang="en"] body{direction:ltr;text-align:left}
+html[lang="en"] .skip{left:auto;right:12px}
+html[lang="en"] .nav a,
+html[lang="en"] .brand,
+html[lang="en"] .section-head,
+html[lang="en"] .card,
+html[lang="en"] .voice-copy,
+html[lang="en"] .founder-body,
+html[lang="en"] .proj-info,
+html[lang="en"] .faq-item,
+html[lang="en"] .contact-form,
+html[lang="en"] .client-chip{text-align:left}
+html[lang="en"] .clip-meta span{text-align:left}
+html[lang="en"] .soon-badge{left:auto;right:16px}
+html[lang="en"] .work-list span,
+html[lang="en"] .cert-list li{padding-inline-start:16px}
+html[lang="en"] .proj-links,
+html[lang="en"] .founder-actions,
+html[lang="en"] .voice-meta,
+html[lang="en"] .tones,
+html[lang="en"] .dialect-chips{justify-content:flex-start}
+html[lang="en"] .lang-switch{font-size:13px;letter-spacing:.02em}
+html[lang="en"] .eyebrow{letter-spacing:.06em}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3{letter-spacing:-.02em;line-height:1.15}
+html[lang="en"] .section-sub,
+html[lang="en"] .voice-sub,
+html[lang="en"] .card p,
+html[lang="en"] .faq-item p{line-height:1.75}
+
+@media (max-width:900px){
+  html[lang="en"] .brand span{max-width:min(52vw,220px)}
+}
+@media (max-width:820px){
+  html[lang="en"] .founder-card-compact{flex-direction:row;flex-wrap:wrap}
+  html[lang="en"] .founder-actions{justify-content:flex-start}
+}
