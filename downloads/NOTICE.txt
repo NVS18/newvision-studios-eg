@@ -1,0 +1,21 @@
+Newvision Display
+Copyright 2026 Ahmed Mokhtar (Newvision EG).
+https://ahmedmokhtar-official.web.app/
+
+This product includes software developed as part of the Roboto project
+(https://github.com/googlefonts/roboto).
+Copyright 2011 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+
+Newvision Display is a modified version of Roboto, renamed. Newvision Display
+is not Google Roboto and is not endorsed by or affiliated with Google. The
+modifications are:
+
+1. The family and style names, the PostScript names, the unique identifier
+   and the manufacturer/designer records are changed from Roboto to
+   Newvision Display. Nothing in the font is named Roboto except this
+   attribution and the licence text.
+2. Four glyphs are added as outlines: the Newvision "2 Men" mark at U+E000,
+   the STTAP seal at U+E001, a NEWVISION wordmark ligature and an STTAP
+   ligature. The wordmark and the seal are taken from Newvision's own artwork.
+3. No Roboto outline, metric, hinting or layout table is otherwise altered.

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ثيم نيوفيجن — نظام التصميم اللي بواباتنا شغالة بيه</title>
+<meta name="description" content="نظام تصميم نيوفيجن: الألوان والخط والأزرار والكروت والنماذج والأيقونات المستخدمة فعلاً في بواباتنا، بالقيم الحقيقية وطريقة استخدامه بسطر واحد.">
+<link rel="canonical" href="https://newvision-studios-eg.web.app/theme">
+<link rel="alternate" hreflang="ar" href="https://newvision-studios-eg.web.app/theme">
+<link rel="alternate" hreflang="en" href="https://newvision-studios-eg.web.app/en/theme">
+<link rel="alternate" hreflang="x-default" href="https://newvision-studios-eg.web.app/en/theme">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ثيم نيوفيجن — نظام التصميم اللي بواباتنا شغالة بيه">
+<meta property="og:description" content="الألوان والخط والأزرار والكروت والنماذج والأيقونات بالقيم الحقيقية، وطريقة استخدامه بسطر واحد.">
+<meta property="og:url" content="https://newvision-studios-eg.web.app/theme">
+<meta property="og:image" content="https://newvision-studios-eg.web.app/favicon.png">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ثيم نيوفيجن — نظام التصميم">
+<meta name="twitter:description" content="الألوان والخط والأزرار والكروت والنماذج والأيقونات بالقيم الحقيقية.">
+<link rel="icon" href="/favicon.png">
+<style>
+/* نفس قيم theme-amaze.css بالحرف — الصفحة بتعرض التعريف الحقيقي، مش نسخة تانية منه */
+:root{
+  --bg:#ffffff; --panel:#f7f7f7; --tile:#f4f4f4;
+  --ink:#141414; --ink-strong:#000000; --grey:#3d3d3d; --muted:#767676;
+  --line:#e9e9e9; --line-2:#cfcfcf;
+  --accent:#000000; --accent-soft:#f2f2f2;
+  --radius:6px; --radius-lg:10px;
+  --font:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);letter-spacing:-.005em;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:26px 18px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.top b{font-size:16px;font-weight:900}
+.top a{color:var(--muted);font-size:13px;text-decoration:none}
+h1{font-size:clamp(24px,6vw,34px);font-weight:900;letter-spacing:-.022em;margin:26px 0 8px}
+.lead{color:#5c5c5c;font-size:14px;line-height:1.9;margin:0 0 26px}
+h2{font-size:15px;font-weight:900;letter-spacing:-.012em;margin:0 0 14px}
+.card{border:1px solid var(--line);border-radius:var(--radius-lg);background:#fff;padding:18px;margin:0 0 16px;transition:border-color .14s ease}
+.card:hover{border-color:#000}
+.sub{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.8}
+/* الأزرار — نفس تعريف theme-amaze.css */
+.btn{display:inline-block;font-family:var(--font);font-size:13px;font-weight:800;letter-spacing:.005em;border-radius:999px;padding:11px 20px;text-decoration:none;cursor:pointer;transition:background .14s ease,color .14s ease,border-color .14s ease,transform .14s ease}
+.btn-primary{background:#000;color:#fff;border:1.5px solid #000}
+.btn-primary:hover{background:#242424;border-color:#242424;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:#000;border:1.5px solid #000}
+.btn-ghost:hover{background:#000;color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.tokens{width:100%;border-collapse:collapse;font-size:12.5px}
+.tokens th,.tokens td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tokens th{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.04em}
+.tokens code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;unicode-bidi:embed;font-size:12px}
+.sw{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid var(--line-2);vertical-align:-3px;margin-inline-end:6px}
+.tile{background:var(--tile);border-radius:var(--radius);padding:14px;font-size:12.5px;color:var(--grey)}
+.field{display:block;margin:0 0 10px}
+.field span{display:block;font-size:12px;font-weight:800;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font-family:var(--font);font-size:14px;padding:11px 12px;border:1px solid var(--line-2);border-radius:var(--radius);background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #000;outline-offset:1px;border-color:#000}
+.note-box{border:1px solid var(--line);border-right:4px solid #000;border-radius:var(--radius);padding:12px 14px;font-size:12.5px;line-height:1.8;background:var(--panel)}
+.table{width:100%;border-collapse:collapse;font-size:12.5px}
+.table th,.table td{text-align:right;padding:10px;border-bottom:1px solid var(--line)}
+.table th{font-size:11px;color:var(--muted);font-weight:800}
+.crumbs{font-size:12px;color:var(--muted);margin:0 0 12px}
+.crumbs b{color:var(--ink)}
+.icons{display:flex;gap:14px;flex-wrap:wrap;margin:0}
+.icons span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10px;color:var(--muted);width:58px}
+.icons svg{width:22px;height:22px;stroke:#000;fill:none;stroke-width:1.6}
+.skel{height:12px;border-radius:6px;background:linear-gradient(90deg,#f4f4f4 0%,#e9e9e9 50%,#f4f4f4 100%);background-size:200% 100%;animation:sh 1.4s linear infinite;margin:0 0 8px}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.empty{border:1px dashed var(--line-2);border-radius:var(--radius-lg);padding:24px;text-align:center;color:var(--muted);font-size:12.5px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;font-size:12px;line-height:1.7;overflow:auto;direction:ltr;text-align:left;margin:0}
+.gh{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px 16px}
+.gh b{display:block;font-size:14px;font-weight:900}
+.gh span{display:block;font-size:12px;color:var(--muted);margin-top:3px;font-family:ui-monospace,Menlo,monospace;direction:ltr;text-align:left}
+.gh .go{margin-inline-start:auto;font-size:12px;color:var(--muted)}
+.foot{margin-top:24px;font-size:12px;color:var(--muted);text-align:center;line-height:1.8}
+</style>
+<style id="acc-card-css">
+.acc-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;font-size:15px;font-weight:800;color:#141414}
+.acc-card>summary::-webkit-details-marker{display:none}
+.acc-card>summary::after{content:"+";margin-inline-start:auto;font-size:18px;color:#767676}
+.acc-card[open]>summary::after{content:"–"}
+.acc-card[open]>summary{margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><b>نيوفيجن ستوديوز</b><a href="/">← الموقع</a></div>
+
+  <h1>ثيم نيوفيجن</h1>
+  <p class="lead">ده مش تصميم جديد — ده نفس التصميم اللي بواباتنا شغالة بيه فعلاً، معروض كنظام: نفس الألوان، نفس الخط، نفس الأزرار والكروت والنماذج والأيقونات، بالقيم الحقيقية اللي في ملف الثيم اللي على الموقع.</p>
+
+  <section class="card">
+    <h2>
+    <details class="acc-card"><summary>The idea</summary>الفكرة</h2>
+    <p class="sub">الثيم طبقة فوق تنسيق البوابة نفسها، مش استبدال له. بيحط فوقه: أبيض وأسود بتباين عالي، خطوط عريضة، مساحات نضيفة، زرار أسود بنص أبيض، وحواف هادية. الهدف إن أي بوابة جديدة تاخد نفس الشكل من غير ما حد يبدأ من الصفر، ومن غير ما نلمس كود البوابة الشغال.</p>
+    <p class="sub">الشكل ده هو اللي البوابات بتشتغل بيه دلوقتي — مش موكاب ولا معاينة، وكل عنصر تحت مرسوم بنفس تعريف الـCSS اللي على السيرفر.</p>
+      </details>
+  </section>
+
+  <section class="card">
+    <h2>المشروع <small>— عيّنة من شغلنا</small></h2>
+    <p class="sub" style="color:#333"><b>المشروع:</b> نظام تصميم موحّد لبوابات نيوفيجن، بدل ما كل بوابة تبدأ شكلها من الصفر.</p>
+    <p class="sub" style="color:#333"><b>اللي عملناه:</b> قيم ألوان وخط ومسافات محددة، تعريف واحد للأزرار والكروت والنماذج والجداول والتنبيهات، مجموعة أيقونات مونو، وحالات تحميل وفاضي — كله في ملف واحد فوق تنسيق البوابة.</p>
+    <p class="sub" style="color:#333"><b>بيتستخدم إزاي:</b> سطر واحد بعد تنسيق البوابة، وبعدها أي عنصر بالكلاسات دي بياخد الشكل على طول.</p>
+    <p class="sub" style="color:#333"><b>اللي بياخده العميل:</b> الملف كامل بالمتغيرات والعناصر، وطريقة الاستخدام، والنسخة اللي شغالة على بواباتنا كمرجع حقيقي.</p>
+  </section>
+
+  <section class="card">
+    <h2>الألوان</h2>
+    <p class="sub">أبيض للخلفية، أسود للحبر، وسلّم رمادي بينهم. مفيش ألوان تانية في النظام — عشان أي بوابة تدخل عليه من غير ما يحصل تصادم.</p>
+    <table class="tokens">
+      <tr><th>المتغير</th><th>القيمة</th><th>الاستخدام</th></tr>
+      <tr><td><code>--bg</code></td><td><span class="sw" style="background:#ffffff"></span><code>#ffffff</code></td><td>الخلفية</td></tr>
+      <tr><td><code>--panel</code></td><td><span class="sw" style="background:#f7f7f7"></span><code>#f7f7f7</code></td><td>خلفية الأقسام والصناديق</td></tr>
+      <tr><td><code>--tile</code></td><td><span class="sw" style="background:#f4f4f4"></span><code>#f4f4f4</code></td><td>البلاطات وأيقونة الكارت</td></tr>
+      <tr><td><code>--ink</code></td><td><span class="sw" style="background:#141414"></span><code>#141414</code></td><td>النص الأساسي</td></tr>
+      <tr><td><code>--ink-strong</code></td><td><span class="sw" style="background:#000000"></span><code>#000000</code></td><td>العناوين والزرار الأساسي</td></tr>
+      <tr><td><code>--grey</code></td><td><span class="sw" style="background:#3d3d3d"></span><code>#3d3d3d</code></td><td>نص ثانوي غامق</td></tr>
+      <tr><td><code>--muted</code></td><td><span class="sw" style="background:#767676"></span><code>#767676</code></td><td>شرح وتفاصيل</td></tr>
+      <tr><td><code>--line</code></td><td><span class="sw" style="background:#e9e9e9"></span><code>#e9e9e9</code></td><td>الحدود الفاصلة</td></tr>
+      <tr><td><code>--line-2</code></td><td><span class="sw" style="background:#cfcfcf"></span><code>#cfcfcf</code></td><td>حدود الحقول</td></tr>
+      <tr><td><code>--radius</code></td><td><code>6px</code></td><td>الحقول والصناديق الصغيرة</td></tr>
+      <tr><td><code>--radius-lg</code></td><td><code>10px</code></td><td>الكروت</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>الخط</h2>
+    <p class="sub">خط واحد لكل حاجة: Cairo، وبعده خطوط النظام. العناوين بوزن ٩٠٠، والعنوان الفرعي ٨٠٠، والنص العادي ٤٠٠–٦٠٠. المسافة بين الحروف سالبة خفيفة في العناوين عشان تبقى متماسكة.</p>
+    <div class="tile">
+      <div style="font-size:30px;font-weight:900;letter-spacing:-.022em;margin-bottom:6px">عنوان رئيسي — 900</div>
+      <div style="font-size:19px;font-weight:800;letter-spacing:-.012em;margin-bottom:6px">عنوان فرعي — 800</div>
+      <div style="font-size:14px;font-weight:400;line-height:1.9">نص عادي — 400. الجملة دي مكتوبة بنفس الخط والوزن اللي البوابات بتستخدمه في القراية.</div>
+      <div style="font-size:11px;font-weight:800;letter-spacing:.14em;margin-top:10px">EYEBROW — 800 / .14em</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>الأزرار</h2>
+    <p class="sub">تعريف واحد، شكل pill، وحالتين: أساسي أسود بنص أبيض، وثانوي أبيض بحد أسود. الحواف ٩٩٩px، الوزن ٨٠٠، والحركة ٠٫١٤ ثانية.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="#">زرار أساسي</a>
+      <a class="btn btn-ghost" href="#">زرار ثانوي</a>
+      <button class="btn btn-primary" disabled>معطّل</button>
+    </div>
+    <p class="sub" style="margin:0">على الماوس: الأساسي بيفتح لـ#242424 وبيرتفع ١px، والثانوي بيقلب أسود بنص أبيض. على الموبايل بيفضل زي ما هو.</p>
+  </section>
+
+  <section class="card">
+    <h2>الكروت والمساحات</h2>
+    <p class="sub">الكارت مسطّح: خلفية بيضاء، حد رمادي رفيع، حواف ١٠px، ومن غير ظل. على الماوس الحد بيبقى أسود وبيرتفع ١px بس.</p>
+    <div class="tile" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;background:transparent;padding:0">
+      <div style="background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px">
+        <div style="width:34px;height:34px;border-radius:8px;background:#f4f4f4;display:flex;align-items:center;justify-content:center;margin-bottom:10px">
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="#000" fill="none" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </div>
+        <b style="font-size:13.5px">كارت</b>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0 0">حد رفيع، حواف ١٠px، بدون ظل، وأيقونة في مربع رمادي ٨px.</p>
+      </div>
+      <div style="background:#fff;border:1px solid #000;border-radius:var(--radius-lg);padding:14px">
+        <div style="width:34px;height:34px;border-radius:8px;background:#f4f4f4;display:flex;align-items:center;justify-content:center;margin-bottom:10px">
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="#000" fill="none" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <b style="font-size:13.5px">كارت على الماوس</b>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0 0">الحد بيبقى أسود وبيرتفع ١px — من غير ظل.</p>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:12px;margin-bottom:0">المسافات: ٨ · ١٢ · ١٦ · ٢٤ · ٣٢ · ٤٨ · ٦٤px. الأقسام بتفصلها ٤٨–٦٤px، وجوه الكارت ١٤–١٨px.</p>
+  </section>
+
+  <section class="card">
+    <h2>النماذج</h2>
+    <label class="field"><span>الاسم</span><input type="text" placeholder="اكتب الاسم"></label>
+    <label class="field"><span>نوع الخدمة</span><select><option>تعليق صوتي</option><option>هوية بصرية</option><option>مونتاج</option></select></label>
+    <label class="field"><span>تفاصيل</span><textarea rows="3" placeholder="اكتب اللي محتاجه"></textarea></label>
+    <div class="row"><a class="btn btn-primary" href="#">إرسال</a><a class="btn btn-ghost" href="#">إلغاء</a></div>
+    <p class="sub" style="margin:0">الحقول حوافها ٦px وحدها #cfcfcf، والتركيز إطار أسود ٢px. الزرار في النموذج دايماً أساسي، وجنبه ثانوي للإلغاء.</p>
+  </section>
+
+  <section class="card">
+    <h2>التنبيهات والجداول</h2>
+    <div class="note-box" style="margin-bottom:12px">تنبيه: الحد الجانبي أسود ٤px، والخلفية #f7f7f7. مفيش ألوان تحذير — الرسالة نفسها هي اللي بتقول الحالة.</div>
+    <table class="table">
+      <tr><th>البوابة</th><th>الحالة</th><th>آخر تحديث</th></tr>
+      <tr><td>Pharmacy 101</td><td>شغّالة</td><td>٢٧ ديسمبر</td></tr>
+      <tr><td>History Portal</td><td>شغّالة</td><td>٢٧ ديسمبر</td></tr>
+      <tr><td>Moments</td><td>تحت الإنشاء</td><td>—</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>الأيقونات</h2>
+    <p class="sub">مونو لاين، سماكة ١٫٦px، مقاس ٢٢px، لونها أسود، ومن غير أي تعبئة. مجموعة صغيرة بتغطي الاستخدام اليومي.</p>
+    <div class="icons">
+      <span><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>رئيسية</span>
+      <span><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>بحث</span>
+      <span><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>قائمة</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>إضافة</span>
+      <span><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>إغلاق</span>
+      <span><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>تم</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تنزيل</span>
+      <span><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>بريد</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>التحميل والحالة الفاضية</h2>
+    <div class="skel" style="width:70%"></div>
+    <div class="skel" style="width:90%"></div>
+    <div class="skel" style="width:55%;margin-bottom:14px"></div>
+    <div class="empty">مفيش حاجة هنا لسه — أول ما تضيف حاجة هتظهر في المكان ده.</div>
+  </section>
+
+  <section class="card">
+    <h2>إزاي أي بوابة تاخده</h2>
+    <p class="sub">سطر واحد بعد تنسيق البوابة نفسه — الثيم طبقة فوق، مش بديل:</p>
+    <pre>&lt;link rel="stylesheet" href="/styles.css"&gt;
+&lt;link rel="stylesheet" href="/theme-amaze.css"&gt;</pre>
+    <p class="sub" style="margin:12px 0 0">بعدها أي عنصر بالكلاسات دي بياخد الشكل على طول: <code>.btn .btn-primary</code> · <code>.btn-ghost</code> · <code>.card</code> · <code>.eyebrow</code> · <code>.section-tint</code> — والمتغيرات فوق كلها على <code>:root</code>، فأي بوابة تقدر تغيّر قيمة واحدة وتفضل متسقة.</p>
+  </section>
+
+  <section class="card">
+    <h2>الريبو</h2>
+    <div class="gh">
+      <svg width="26" height="26" viewBox="0 0 16 16" fill="#111" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      <span style="flex:1"><b>NVS18 / nvs-theme</b><span>github.com/NVS18/nvs-theme</span></span>
+      <span class="go">قريبًا</span>
+    </div>
+    <p class="sub" style="margin:12px 0 0">الريبو هيطلع بالملف كامل (tokens + كل العناصر) وأمثلة استخدام، لحد ساعتها الثيم شغّال على الموقع نفسه والملف هو المرجع.</p>
+  </section>
+
+  <p class="foot">ثيم نيوفيجن — نيوفيجن ستوديوز · نفس التصميم اللي البوابات شغالة بيه</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+/* Newvision Display — 12 styles, Apache License 2.0.
+   Files live next to this CSS in the same folder. */
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Thin-v1100.woff2") format("woff2"),url("NewvisionDisplay-Thin-v1100.ttf") format("truetype");font-weight:100;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-ThinItalic-v1100.woff2") format("woff2"),url("NewvisionDisplay-ThinItalic-v1100.ttf") format("truetype");font-weight:100;font-style:italic;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Light-v1100.woff2") format("woff2"),url("NewvisionDisplay-Light-v1100.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-LightItalic-v1100.woff2") format("woff2"),url("NewvisionDisplay-LightItalic-v1100.ttf") format("truetype");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Regular-v1100.woff2") format("woff2"),url("NewvisionDisplay-Regular-v1100.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Italic-v1100.woff2") format("woff2"),url("NewvisionDisplay-Italic-v1100.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Medium-v1100.woff2") format("woff2"),url("NewvisionDisplay-Medium-v1100.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-MediumItalic-v1100.woff2") format("woff2"),url("NewvisionDisplay-MediumItalic-v1100.ttf") format("truetype");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Bold-v1100.woff2") format("woff2"),url("NewvisionDisplay-Bold-v1100.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-BoldItalic-v1100.woff2") format("woff2"),url("NewvisionDisplay-BoldItalic-v1100.ttf") format("truetype");font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-Black-v1100.woff2") format("woff2"),url("NewvisionDisplay-Black-v1100.ttf") format("truetype");font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:"Newvision Display";src:url("NewvisionDisplay-BlackItalic-v1100.woff2") format("woff2"),url("NewvisionDisplay-BlackItalic-v1100.ttf") format("truetype");font-weight:900;font-style:italic;font-display:swap}

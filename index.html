@@ -525,6 +525,19 @@
   ]
 }
 </script>
+<style id="acc-css">
+/* قوايم مقفولة للأقسام الطويلة — الشكل بس، مفيش محتوى اتشال */
+.acc{border-top:1px solid #e9e9e9;margin:0}
+.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:18px 2px;
+  font-size:17px;font-weight:900;letter-spacing:-.01em;color:#141414}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";margin-inline-start:auto;font-size:20px;font-weight:700;color:#767676;line-height:1}
+.acc[open]>summary::after{content:"–"}
+.acc>summary:hover{color:#000}
+.acc .acc-e{font-size:11px;font-weight:800;letter-spacing:.14em;color:#767676}
+.acc[open]>summary{border-bottom:1px solid #e9e9e9;margin-bottom:8px}
+.acc .wrap{padding-top:8px}
+</style>
 </head>
 <body>
 <a class="skip" href="#services">تخطَّ إلى الخدمات</a>
@@ -762,7 +775,7 @@
   </section>
 
   <!-- ================= WORK ================= -->
-  <section class="section section-tint" id="work">
+  <section class="section section-tint" id="work"><details class="acc"><summary><span class="acc-t">شغل بيتفرج عليه</span><span class="acc-e">أعمالنا</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">أعمالنا</p>
@@ -779,7 +792,7 @@
         <figcaption>ديمو صوت نيوفيجن — ١٩ كليب من أعمال التعليق الصوتي.</figcaption>
       </figure>
     </div>
-  </section>
+  </details></section>
 
   <!-- ================= PORTALS ================= -->
   <section class="section" id="portals">
@@ -838,6 +851,22 @@
             <span class="portal-url">sttap-eg.web.app</span>
           </span>
         </a>
+        <a class="portal" href="/theme">
+          <span class="monogram">D</span>
+          <span class="portal-body">
+            <strong>ثيم نيوفيجن — نظام التصميم</strong>
+            <span class="portal-desc">الألوان والخط والأزرار والكروت والنماذج والأيقونات اللي بواباتنا شغّالة بيها، بالقيم الحقيقية.</span>
+            <span class="portal-url">newvision-studios-eg.web.app/theme</span>
+          </span>
+        </a>
+        <a class="portal" href="/typeface">
+          <span class="monogram">T</span>
+          <span class="portal-body">
+            <strong>خط نيوفيجن — Newvision Display</strong>
+            <span class="portal-desc">عيلة الخط: ١٢ وزن وميل، وعلامة الراجلين وختم STTAP جوه الخط نفسه. تحميل TTF و WOFF2 برخصة Apache 2.0.</span>
+            <span class="portal-url">newvision-studios-eg.web.app/typeface</span>
+          </span>
+        </a>
         <a class="portal is-soon" href="https://moments-eg.web.app" target="_blank" rel="noopener">
           <span class="monogram">M</span>
           <span class="portal-body">
@@ -867,7 +896,7 @@
   </section>
 
   <!-- ================= CLIENTS ================= -->
-  <section class="section" id="dialects">
+  <section class="section" id="dialects"><details class="acc"><summary><span class="acc-t">نفس النص بلهجات مختلفة</span><span class="acc-e">ديمو اللهجات</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">ديمو اللهجات</p>
@@ -932,9 +961,9 @@
         </article>
       </div>
     </div>
-  </section>
+  </details></section>
 
-  <section class="section section-tint" id="female">
+  <section class="section section-tint" id="female"><details class="acc"><summary><span class="acc-t">ديمو النبرات الحريمي</span><span class="acc-e">ديمو النبرات</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">ديمو النبرات</p>
@@ -1023,7 +1052,7 @@
         </article>
       </div>
     </div>
-  </section>
+  </details></section>
 
   <section class="section" id="projects">
     <div class="wrap">
@@ -1253,7 +1282,7 @@
     </div>
   </section>
 
-  <section class="section section-tint" id="clients">
+  <section class="section section-tint" id="clients"><details class="acc"><summary><span class="acc-t">شغل مع ناس بنحترمهم</span><span class="acc-e">عملاء تشرفنا بالتعامل معهم</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">عملاء تشرفنا بالتعامل معهم</p>
@@ -1318,10 +1347,10 @@
       </div>
       <p style="margin:16px 0 0;text-align:center;font-size:12.5px;color:#8a8a8a">اللي مذكور هنا هو المسموح بالإفصاح عنه ضمن سياسة الإفصاح — وأي شغل تاني محمي باتفاقية عدم إفصاح (NDA).</p>
     </div>
-  </section>
+  </details></section>
 
   <!-- ================= CONTACT ================= -->
-  <section class="section" id="founder">
+  <section class="section" id="founder"><details class="acc"><summary><span class="acc-t">أحمد مختار</span><span class="acc-e">المؤسس</span></summary>
     <div class="wrap">
       <div class="founder-card-compact">
         <img class="founder-photo" src="/assets/founder.webp" alt="أحمد مختار — مؤسس نيوفيجن ستوديوز" width="120" height="120">
@@ -1351,9 +1380,9 @@
         </a>
       </div>
     </div>
-  </section>
+  </details></section>
 
-  <section class="section section-tint" id="confidentiality">
+  <section class="section section-tint" id="confidentiality"><details class="acc"><summary><span class="acc-t">سرية وأمان</span><span class="acc-e">الثقة</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">الثقة</p>
@@ -1368,9 +1397,9 @@
       <p style="margin:22px 0 0;font-size:14px;line-height:1.95;color:#404040;text-align:center">جزء المتجر والدفع والشحن بيتم عن طريق طرف تالت (Amaze Store / Amaze Commerce)، وبيانات الدفع والشحن بتتعامل معاهم حسب سياستهم. <a href="https://amazecommerce.com/policies/corporate/privacy-policy" target="_blank" rel="noopener" style="color:#0f7a4f;text-decoration:underline">سياسة الخصوصية</a></p>
       <p style="margin:22px 0 0;text-align:center"><a class="btn btn-primary" href="/nda" target="_blank" rel="noopener">اقرأ NDA كاملة</a></p>
     </div>
-  </section>
+  </details></section>
 
-  <section class="section" id="guarantees">
+  <section class="section" id="guarantees"><details class="acc"><summary><span class="acc-t">التعامل والضمانات</span><span class="acc-e">الضمانات</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">الضمانات</p>
@@ -1383,9 +1412,9 @@
         <article class="card"><h3>أمان — SSL وS/MIME</h3><p>شهادات الأمان SSL وS/MIME للإيميل عند الحاجة.</p></article>
       </div>
     </div>
-  </section>
+  </details></section>
 
-  <section class="section section-tint" id="faq">
+  <section class="section section-tint" id="faq"><details class="acc"><summary><span class="acc-t">أسئلة بتتكرر</span><span class="acc-e">الشركة</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">الشركة</p>
@@ -1454,7 +1483,7 @@
         </details>
       </div>
     </div>
-  </section>
+  </details></section>
 
   <section class="section" id="contact">
     <div class="wrap contact-wrap">
@@ -1483,7 +1512,7 @@
       </form>
     </div>
   </section>
-  <section class="section section-tint" id="terms">
+  <section class="section section-tint" id="terms"><details class="acc"><summary><span class="acc-t">التعامل والتسليم</span><span class="acc-e">الشروط</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">الشروط</p>
@@ -1499,7 +1528,7 @@
         <p style="margin:22px 0 0;padding-top:18px;border-top:1px solid #e6e6e6;font-size:13.5px;line-height:1.9;color:#6b6b6b">CEO Ahmed Mokhtar — مؤسس STTAP، وهي شركة تابعة لـNewvision Studios EG Inc.، وكل البوابات والمحتوى والعلامات والأصول المرتبطة بها.</p>
       </div>
     </div>
-  </section>
+  </details></section>
 
 </main>
 

@@ -529,6 +529,19 @@
   ]
 }
 </script>
+<style id="acc-css">
+/* قوايم مقفولة للأقسام الطويلة — الشكل بس، مفيش محتوى اتشال */
+.acc{border-top:1px solid #e9e9e9;margin:0}
+.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:18px 2px;
+  font-size:17px;font-weight:900;letter-spacing:-.01em;color:#141414}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";margin-inline-start:auto;font-size:20px;font-weight:700;color:#767676;line-height:1}
+.acc[open]>summary::after{content:"–"}
+.acc>summary:hover{color:#000}
+.acc .acc-e{font-size:11px;font-weight:800;letter-spacing:.14em;color:#767676}
+.acc[open]>summary{border-bottom:1px solid #e9e9e9;margin-bottom:8px}
+.acc .wrap{padding-top:8px}
+</style>
 </head>
 <body>
 <a class="skip" href="#services">Skip to services</a>
@@ -844,6 +857,22 @@
             <span class="portal-url">sttap-eg.web.app</span>
           </span>
         </a>
+        <a class="portal" href="/en/theme">
+          <span class="monogram">D</span>
+          <span class="portal-body">
+            <strong>Newvision Theme — Design System</strong>
+            <span class="portal-desc">The colours, type, buttons, cards, forms and icons our portals already run, shown with their real values.</span>
+            <span class="portal-url">newvision-studios-eg.web.app/theme</span>
+          </span>
+        </a>
+        <a class="portal" href="/typeface">
+          <span class="monogram">T</span>
+          <span class="portal-body">
+            <strong>Newvision Display — Typeface</strong>
+            <span class="portal-desc">The family: twelve styles, with Newvision's 2 Men mark and the STTAP seal inside the font. TTF and WOFF2, Apache License 2.0.</span>
+            <span class="portal-url">newvision-studios-eg.web.app/typeface</span>
+          </span>
+        </a>
         <div class="portal is-soon">
           <span class="monogram">N</span>
           <span class="portal-body">
@@ -857,7 +886,7 @@
   </section>
 
   <!-- ================= CLIENTS ================= -->
-  <section class="section" id="dialects">
+  <section class="section" id="dialects"><details class="acc"><summary><span class="acc-t">The same script in different dialects</span><span class="acc-e">Dialects demo</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Dialects demo</p>
@@ -922,7 +951,7 @@
         </article>
       </div>
     </div>
-  </section>
+  </details></section>
 
   <section class="section section-tint" id="female">
     <div class="wrap">
@@ -1311,7 +1340,7 @@
   </section>
 
   <!-- ================= CONTACT ================= -->
-  <section class="section" id="founder">
+  <section class="section" id="founder"><details class="acc"><summary><span class="acc-t">Ahmed Mokhtar</span><span class="acc-e">The founder</span></summary>
     <div class="wrap">
       <div class="founder-card-compact">
         <img class="founder-photo" src="/assets/founder.webp" alt="أحمد مختار — مؤسس نيوفيجن ستوديوز" width="120" height="120">
@@ -1326,7 +1355,7 @@
         </div>
       </div>
     </div>
-  </section>
+  </details></section>
 
   <section class="section section-tint" id="confidentiality">
     <div class="wrap">
@@ -1345,7 +1374,7 @@
     </div>
   </section>
 
-  <section class="section" id="guarantees">
+  <section class="section" id="guarantees"><details class="acc"><summary><span class="acc-t">Dealings &amp; guarantees</span><span class="acc-e">Guarantees</span></summary>
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Guarantees</p>
@@ -1358,7 +1387,7 @@
         <article class="card"><h3>Security — SSL &amp; S/MIME</h3><p>SSL certificates for sites and S/MIME for email when needed.</p></article>
       </div>
     </div>
-  </section>
+  </details></section>
 
   <section class="section section-tint" id="faq">
     <div class="wrap">
