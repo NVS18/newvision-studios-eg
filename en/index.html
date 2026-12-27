@@ -530,17 +530,27 @@
 }
 </script>
 <style id="acc-css">
-/* قوايم مقفولة للأقسام الطويلة — الشكل بس، مفيش محتوى اتشال */
-.acc{border-top:1px solid #e9e9e9;margin:0}
-.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:18px 2px;
-  font-size:17px;font-weight:900;letter-spacing:-.01em;color:#141414}
+/* قوايم مقفولة بشكل الموقع الأصلي — من غير أي أيقونة إضافة */
+.acc{border:1px solid #e6e6e6;border-radius:10px;background:#fff;margin:0 auto 12px;max-width:860px;overflow:hidden}
+.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 18px;
+  font-weight:700;color:#1a1515;font-size:16px;line-height:1.6}
 .acc>summary::-webkit-details-marker{display:none}
-.acc>summary::after{content:"+";margin-inline-start:auto;font-size:20px;font-weight:700;color:#767676;line-height:1}
-.acc[open]>summary::after{content:"–"}
+.acc>summary::after,.acc>summary::before{content:none;display:none}
 .acc>summary:hover{color:#000}
-.acc .acc-e{font-size:11px;font-weight:800;letter-spacing:.14em;color:#767676}
-.acc[open]>summary{border-bottom:1px solid #e9e9e9;margin-bottom:8px}
-.acc .wrap{padding-top:8px}
+.acc .acc-t{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.acc .acc-e{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.14em;color:#6f6f6f;white-space:nowrap}
+.acc[open]>summary{border-bottom:1px solid #e6e6e6}
+.acc .wrap{padding:0}
+.acc .wrap>.section-head{padding:14px 18px 0}
+section.section:has(> .acc){padding-top:0;padding-bottom:0}
+.faq-item summary::after,.faq-item summary::before{content:none;display:none}
+</style>
+<style id="portal-fit">
+/* منع خروج صف «قريبًا» في قسم البوابات عن الشاشة على المقاسات الضيقة — الشكل نفسه، بس السماح باللف */
+@media (max-width: 430px){
+  .portal.is-soon .portal-body strong{flex:0 1 auto;min-width:0;overflow-wrap:anywhere}
+  .portal.is-soon .portal-body{gap:6px 10px}
+}
 </style>
 </head>
 <body>

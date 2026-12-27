@@ -193,3 +193,10 @@ h3{ font-weight:800; letter-spacing:-.012em; }
 @media (max-width:520px){
   .mock-grid{ grid-template-columns:1fr }
 }
+
+/* EN فقط: على الشاشات الضيقة جدًا اسم البراند يظهر كامل بدل ما يتقص */
+@media (max-width:400px){
+  html[lang="en"] .site-header .lang-switch{ height:34px; padding:0 12px; font-size:12.5px }
+  html[lang="en"] .header-right{ gap:6px }
+  html[lang="en"] .brand span{ text-overflow:clip }
+}
